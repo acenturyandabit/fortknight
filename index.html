@@ -37,6 +37,7 @@
             <option selected value="en">Select a language</option>
             <option value="en">English</option>
             <option value="ar">العربية (Arabic)</option>
+            <option value="fr">Français (French)</option>
         </select>
     </div>
 
@@ -107,16 +108,16 @@
                     <p>Pawns move in direction indicated <b>every two turns</b> and can take on forward diagonals in any
                         turn.</p>
 
-                    <span id="gmode-help" class="hidden">You must <button class="button"
+                    <span id="gmode-help" class="hidden">You must <button class="button" data-i18n="ui.forfeit"
                             onclick="forfeitGame()">Forfeit</button> in order to change the game mode</span>
                     <fieldset class="gmode">
                         <legend>
-                            <h3>Game Mode Choice</h3>
+                            <h3 data-i18n="ui.game_mode">Game Mode Choice</h3>
                         </legend>
                         <div id="wrap">
-                            <label>
+                            <label >
                                 <input name="diff" value="classic" type="radio" checked />
-                                Classic
+                                <span data-i18n="ui.classic">Classic</span>
                             </label>
                             <br>
                             <label>
@@ -141,7 +142,8 @@
                             <br>
                             <label>
                                 <input name="diff" value="arcade" type="radio" />
-                                Arcade <text style="color: red"> (Pieces move based on a timer)</text>
+                                <span data-i18n="ui.arcade">Arcade</span>
+                                <text style="color: red"> (Pieces move based on a timer)</text>
                             </label>
                             <br>
                             <label>

@@ -1,0 +1,15 @@
+{
+  "ui": {
+    "title": "Quinzaine",
+    "subtitle": "Bataille royale d'échecs",
+    "begin": "Commencer",
+    "game_mode": "Choix du mode de jeu",
+    "classic": "Classique",
+    "arcade": "Arcade",
+    "forfeit": "Perdre"
+  },
+  "game": {
+    "checkmate": "Échec et mat!",
+    "stalemate": "Impasse!"
+  }
+}
