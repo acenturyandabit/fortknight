@@ -6,6 +6,9 @@
     <link rel="icon" href="images/knight.svg">
     </link>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-http-backend/i18nextHttpBackend.min.js"></script>
+    <script src="https://unpkg.com/i18next-browser-languagedetector/i18nextBrowserLanguageDetector.min.js"></script>
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-171629673-2"></script>
     <script>
@@ -25,11 +28,16 @@
 </head>
 
 <body>
-    <div class="dark-mode">
+    <div class="dark-mode" style="display: flex;">
         <label class="dark-mode-switch">
             <input type="checkbox">
             <span class="slider"></span>
         </label>
+        <select id="language-select" style="padding: 8px 12px; border-radius: 20px; border: 2px solid #4a4a4a; background-color: #2d2d2d; color: #fff; font-size: 14px; cursor: pointer; outline: none; margin-left: 10px;">
+            <option selected value="en">Select a language</option>
+            <option value="en">English</option>
+            <option value="ar">العربية (Arabic)</option>
+        </select>
     </div>
 
 
@@ -39,8 +47,8 @@
             <header>
                 <img src="images/logo.webp" alt="logo" />
                 <div class="title">
-                    <h1>Fortknight</h1>
-                    <h2>Chess Battle Royale</h2>
+                    <h1 class="title" data-i18n="ui.title">Fortknight</h1>
+                    <h2 class="subtitle" data-i18n="ui.subtitle">Chess Battle Royale</h2>
                 </div>
             </header>
             <div class="board">
@@ -62,7 +70,7 @@
                         <p class="fixed-color" style="color:white">Your score: <span class="fixed-color"
                                 style="color:white"></span></p>
                     </div>
-                    <button onclick="resetGame();">Begin</button>
+                    <button data-i18n="ui.begin" onclick="resetGame();">Begin</button>
                 </div>
             </div>
             <div id="assets" style="display:none">
@@ -213,6 +221,7 @@
 
     <script src="js/dom_events.js"></script>
     <script src="js/debug.js"></script>
+    <script src="js/i18n-config.js"></script>
 </body>
 
 </html>
