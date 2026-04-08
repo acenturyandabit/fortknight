@@ -1,0 +1,7 @@
+project_id: ${{ secrets.CROWDIN_PROJECT_ID }} # Found in Crowdin project settings
+api_token_env: ${{ secrets.CROWDIN_PERSONAL_TOKEN }} # Use GitHub Secrets for this!
+base_path: "."
+
+files:
+  - source: /locales/en/translation.json
+    translation: /locales/%two_letters_code%/translation.json
