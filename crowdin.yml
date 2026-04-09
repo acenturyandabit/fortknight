@@ -1,5 +1,5 @@
-project_id: ${{ secrets.CROWDIN_PROJECT_ID }} # Found in Crowdin project settings
-api_token_env: ${{ secrets.CROWDIN_PERSONAL_TOKEN }} # Use GitHub Secrets for this!
+project_id_env: CROWDIN_PROJECT_ID # Found in Crowdin project settings
+api_token_env: CROWDIN_PERSONAL_TOKEN # Use GitHub Secrets for this!
 base_path: "."
 
 files:
