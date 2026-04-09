@@ -20,7 +20,7 @@ i18next
   });
 
 function updateContent() {
-    document.querySelector('[data-i18n="ui.title"]').innerHTML = i18next.t('ui.title');
+    // document.querySelector('[data-i18n="ui.title"]').innerHTML = i18next.t('ui.title'); testing purposes
   // Find all elements with the 'data-i18n' attribute
   const elements = document.querySelectorAll('[data-i18n]');
   

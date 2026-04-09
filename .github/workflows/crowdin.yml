@@ -1,4 +1,5 @@
 name: Crowdin Sync
+
 on:
   push:
     branches: [ feat/internationalization ]
@@ -16,5 +17,5 @@ jobs:
           upload_sources: true
           download_translations: true
         env:
-          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
-          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          api_token: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          project_id: ${{ secrets.CROWDIN_PROJECT_ID }}
