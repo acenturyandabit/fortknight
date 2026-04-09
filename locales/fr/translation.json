@@ -1,15 +1,15 @@
 {
   "ui": {
-    "title": "Quinzaine",
-    "subtitle": "Bataille royale d'échecs",
-    "begin": "Commencer",
-    "game_mode": "Choix du mode de jeu",
-    "classic": "Classique",
+    "title": "Fortknight",
+    "subtitle": "Chess Battle Royale",
+    "begin": "Begin",
+    "game_mode": "Game Mode Choice",
+    "classic": "Classic",
     "arcade": "Arcade",
-    "forfeit": "Perdre"
+    "forfeit": "Forfeit"
   },
   "game": {
-    "checkmate": "Échec et mat!",
-    "stalemate": "Impasse!"
+    "checkmate": "Checkmate!",
+    "stalemate": "Stalemate!"
   }
 }

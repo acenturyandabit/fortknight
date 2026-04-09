@@ -1,15 +1,15 @@
 {
   "ui": {
-    "title": "فورت نايت",
-    "subtitle": "لعبة باتل رويال غريبة الأطوار",
-    "begin": "يبدأ",
-    "game_mode": "اختيار وضع اللعبة",
-    "classic": "كلاسيكي",
-    "arcade": "أركيد",
-    "forfeit": "انسحاب"
+    "title": "Fortknight",
+    "subtitle": "Chess Battle Royale",
+    "begin": "Begin",
+    "game_mode": "Game Mode Choice",
+    "classic": "Classic",
+    "arcade": "Arcade",
+    "forfeit": "Forfeit"
   },
   "game": {
-    "checkmate": "كش ملك!",
-    "stalemate": "تعادل!"
+    "checkmate": "Checkmate!",
+    "stalemate": "Stalemate!"
   }
 }
